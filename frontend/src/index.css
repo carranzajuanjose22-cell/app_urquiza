@@ -12,7 +12,7 @@
   --color-gold: #C9A227;
   --color-gold-light: #e6bb3f;
   --color-card: #F8F9FA;
-  --color-border: #E2E6EC;
+  --color-[#E2E6EC]: #E2E6EC;
   --color-muted: #6B7280;
   --font-sans: 'DM Sans', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
@@ -31,7 +31,7 @@ html, body, #root {
 
 body {
   font-family: 'Inter', system-ui, sans-serif;
-  background-color: #ffffff;
+  background-color: #F4F6F9;
   color: #1B2A4A;
   -webkit-font-smoothing: antialiased;
 }
